@@ -5,3 +5,8 @@ export default function Button  ()  {
     </button>
   );
 };
+
+function main(){
+  return "hello world"
+}
+main()
